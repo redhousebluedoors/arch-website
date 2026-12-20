@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontakt | Studio Name</title>
+<meta name="description" content="Kontakt aufnehmen: Anfrage für ein Bauprojekt oder Beratungsgespräch.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="index.html"><img src="assets/logo.svg" alt="Studio Name"></a>
+<nav aria-label="Hauptmenü">
+<a href="index.html">Home</a>
+<a href="projekte.html">Projekte</a>
+<a href="about.html">About</a>
+<a href="kontakt.html" aria-current="page">Kontakt</a>
+</nav>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<h1>Kontakt</h1>
+<p class="lead">Schreib mir kurz, worum es geht. Ich melde mich in der Regel innerhalb von zwei Werktagen.</p>
+</section>
+<section class="sec two">
+<div>
+<h2>Büro</h2>
+<p>Vorname Nachname<br>Straße 1/2<br>1010 Wien</p>
+<p><a href="mailto:office@deine-domain.at">office@deine-domain.at</a><br><a href="tel:+43000000000">+43 000 000 000</a></p>
+</div>
+<div>
+<p id="danke" role="status">Danke für deine Nachricht. Ich melde mich bald.</p>
+<form action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="DEIN_WEB3FORMS_KEY">
+<input type="hidden" name="subject" value="Neue Anfrage über die Website">
+<input type="hidden" name="redirect" value="https://deine-domain.at/kontakt.html#danke">
+<input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label>Name<input type="text" name="name" required autocomplete="name"></label>
+<label>E-Mail<input type="email" name="email" required autocomplete="email"></label>
+<label>Nachricht<textarea name="message" required></textarea></label>
+<button type="submit">Nachricht senden</button>
+</form>
+</div>
+</section>
+</main>
+<footer><div class="wrap">
+<span>© 2026 Vorname Nachname, Architektur</span>
+<span><a href="impressum.html">Impressum</a> &nbsp; <a href="datenschutz.html">Datenschutz</a></span>
+</div></footer>
+</body>
+</html>
